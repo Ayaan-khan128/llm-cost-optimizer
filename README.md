@@ -8,6 +8,20 @@ LLM Cost Optimizer is designed to make LLM infrastructure costs easier to unders
 
 The application uses a deterministic cost calculation engine to provide transparent and reproducible cost estimates.
 
+## Application Screenshots
+
+### 1. Main Dashboard
+![Meterline Dashboard](screenshots/llm%201.png)
+
+### 2. Cost Analysis
+![Cost Analysis](screenshots/llm%202.png)
+
+### 3. Optimization Results
+![Optimization Results](screenshots/llm%203.png)
+
+### 4. Model Recommendations
+![Model Recommendations](screenshots/llm%204.png)
+
 ## Key Features
 
 - Multi-workload cost analysis.
