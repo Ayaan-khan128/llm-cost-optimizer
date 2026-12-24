@@ -123,7 +123,7 @@ if (cachedInputTokens + cacheWriteTokens > 0) {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/api/workloads/analyze-batch",
+        "https://llm-cost-optimizer-k8hs.onrender.com/api/workloads/analyze-batch",
         {
           method: "POST",
           headers: {
@@ -149,7 +149,7 @@ if (cachedInputTokens + cacheWriteTokens > 0) {
 
       setResults(data);
       const recommendationResponse = await fetch(
-  "http://127.0.0.1:8000/api/workloads/recommendations",
+  "https://llm-cost-optimizer-k8hs.onrender.com/api/workloads/recommendations",
   {
     method: "POST",
     headers: { "Content-Type": "application/json" },
