@@ -1,5 +1,13 @@
 # LLM Cost Optimizer
 
+**Live Demo:** https://llm-cost-optimizer-alpha-ruddy.vercel.app/
+
+**Backend API:** https://llm-cost-optimizer-k8hs.onrender.com/
+
+**GitHub Repository:** https://github.com/Ayaan-khan128/llm-cost-optimizer
+
+# LLM Cost Optimizer
+
 A web-based tool that helps teams analyze Large Language Model (LLM) usage costs and identify opportunities to reduce spending through model recommendations, prompt caching, batch processing, and Meterline committed-capacity discounts.
 
 ## Project Overview
