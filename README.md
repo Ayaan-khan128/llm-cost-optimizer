@@ -1,4 +1,13 @@
 # LLM Cost Optimizer
+## Demo Video
+
+Watch the complete project walkthrough:
+
+[LLM Cost Optimizer – Meterline Web Development Assignment](https://youtu.be/PirVzRXG_c0)
+
+This video demonstrates my LLM Cost Optimizer project, developed for the Meterline Web Development Assignment.
+
+The application helps analyze LLM API costs across multiple providers and models and identifies potential savings through model recommendations, prompt caching, batch processing, and Meterline committed-capacity discounts.
 
 **Live Demo:** https://llm-cost-optimizer-alpha-ruddy.vercel.app/
 
