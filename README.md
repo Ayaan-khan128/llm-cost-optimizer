@@ -190,9 +190,19 @@ Run `pytest -v` from the backend directory to execute the test suite.
 
 ## Project Status
 
-The core cost optimization engine, workload analysis APIs, dashboard, database integration, and automated tests have been implemented.
+**Status: Deployed and operational**
 
-Additional product features and deployment work are ongoing.
+- Frontend deployed on Vercel.
+- Backend deployed on Render.
+- PostgreSQL database connected successfully.
+- Workload analysis tested on the live application.
+- Report saving and retrieval APIs tested successfully.
+- GitHub Actions CI pipeline configured.
+- Demo video available on YouTube.
+
+**Note:** AI-powered natural-language intake, transactional email, and public shareable report pages remain future enhancements.
+
+
 
 ## License
 
